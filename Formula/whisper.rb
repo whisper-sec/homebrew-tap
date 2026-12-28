@@ -3,28 +3,28 @@
 class Whisper < Formula
   desc "Give any agent a routable Whisper IPv6 identity and safe egress"
   homepage "https://whisper.online"
-  version "0.302.0"
+  version "0.303.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/whisper-sec/whisper-cli/releases/download/v0.302.0/whisper-darwin-arm64"
-      sha256 "c4fd2c9ad0574f25b7fd1dd7d75b4cd97df560c439ddf8ec0187415a5ebc95d1"
+      url "https://github.com/whisper-sec/whisper-cli/releases/download/v0.303.1/whisper-darwin-arm64"
+      sha256 "1bfd9973ceddf87ddefc5ddd358de16299463f61e1ebaf003cd11b13b7712fe2"
     end
     on_intel do
-      url "https://github.com/whisper-sec/whisper-cli/releases/download/v0.302.0/whisper-darwin-amd64"
-      sha256 "05fb5a26d02b8e8a553dde6922be41b33b28e1377a74d09b9a7017b390d2d563"
+      url "https://github.com/whisper-sec/whisper-cli/releases/download/v0.303.1/whisper-darwin-amd64"
+      sha256 "639176580cfa28229c1d8729ce35a645dc6dc35c09b7857eefdf083c165175cd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/whisper-sec/whisper-cli/releases/download/v0.302.0/whisper-linux-arm64"
-      sha256 "01698abb682c107551070f62949314ac09ce95265205a283ad33c8715fe282b2"
+      url "https://github.com/whisper-sec/whisper-cli/releases/download/v0.303.1/whisper-linux-arm64"
+      sha256 "666490464d307170bf05d41f2ffa9571816d4a715fc2803fc277b91b91f18b10"
     end
     on_intel do
-      url "https://github.com/whisper-sec/whisper-cli/releases/download/v0.302.0/whisper-linux-amd64"
-      sha256 "d9693086c029a6a4531345b3991736e3cd6838c9e5835191e7292743c65519f7"
+      url "https://github.com/whisper-sec/whisper-cli/releases/download/v0.303.1/whisper-linux-amd64"
+      sha256 "90f335d76ced71458665d17a8a9700c92aec1559f426edf70d74765cd32c9d26"
     end
   end
 
